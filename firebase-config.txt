@@ -1,0 +1,2 @@
+API_KEY=AIzaSyDOEMLDaDtqPeirgLkiqdl17TsDF21V7BE
+DATABASE_URL=https://task-force-92d63-default-rtdb.asia-southeast1.firebasedatabase.app/
